@@ -1,0 +1,19 @@
+.about {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .about-title {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: #000;
+  }
+  
+  .about-text {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #555;
+    white-space: pre-line;
+  }
+  

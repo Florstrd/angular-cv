@@ -1,0 +1,19 @@
+<section class="experience">
+    <h1 class="experience-title">My experience</h1>
+  
+    <div class="experience-item" *ngFor="let experience of experiences">
+      <h2 class="role">{{ experience.title }}</h2>
+  
+      <h3 class="company">
+        {{ experience.company }}
+        <span class="duration">{{ experience.duration }}</span>
+      </h3>
+  
+      <ul class="responsibilities">
+        <li *ngFor="let responsibility of experience.responsibilities">
+          {{ responsibility }}
+        </li>
+      </ul>
+    </div>
+  </section>
+  
